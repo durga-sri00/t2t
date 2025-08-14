@@ -179,7 +179,7 @@ class AppTheme {
           fontSize: 14,
         ),
       ),
-      cardTheme: CardTheme(
+      cardTheme: CardThemeData(
         color: AppConstants.surfaceColor,
         elevation: 2,
         shadowColor: Colors.black.withOpacity(0.1),

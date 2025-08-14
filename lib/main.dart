@@ -10,7 +10,7 @@ import 'features/auth/presentation/screens/login_screen.dart';
 import 'features/auth/presentation/screens/register_screen.dart';
 import 'features/auth/presentation/providers/auth_provider.dart';
 import 'features/profile/presentation/screens/profile_screen.dart';
-import 'features/video/presentation/screens/record_screen.dart';
+import ' features/video/presentation/screens/record_screen.dart';
 import 'features/video/presentation/screens/library_screen.dart';
 import 'features/video/presentation/screens/video_analysis_screen.dart';
 import 'features/player_shell/presentation/player_shell.dart';
@@ -329,7 +329,7 @@ class HomeScreen extends ConsumerWidget {
 
           ],
         ),
-      ),
+      ), 
     );
   }
 }
